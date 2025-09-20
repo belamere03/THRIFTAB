@@ -1,0 +1,200 @@
+[
+  {
+    "title": "Understanding Neural Networks in 2025",
+    "date": "2024-12-25",
+    "tags": ["AI", "Machine Learning", "Neural Networks"],
+    "excerpt": "Deep dive into the latest advances in neural network architectures and their practical applications in modern software development.",
+    "file": "articles/neural-networks-2025.html",
+    "category": "ai-ml",
+    "readTime": "12 min read",
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&h=250&fit=crop&auto=format",
+    "author": "TechVoid Team"
+  },
+  {
+    "title": "Next.js 15: Revolutionary Features",
+    "date": "2024-12-22",
+    "tags": ["Web Development", "React", "Next.js"],
+    "excerpt": "Exploring the groundbreaking features in Next.js 15 that are changing how we approach full-stack React development.",
+    "file": "articles/nextjs-15-features.html",
+    "category": "web-dev",
+    "readTime": "8 min read",
+    "image": "https://images.unsplash.com/photo-1627398242454-45a1465c2479?w=400&h=250&fit=crop&auto=format",
+    "author": "TechVoid Team"
+  },
+  {
+    "title": "Zero-Trust Architecture Implementation",
+    "date": "2024-12-15",
+    "tags": ["Security", "Architecture", "DevOps"],
+    "excerpt": "Comprehensive guide to implementing zero-trust security models in modern distributed applications and infrastructure.",
+    "file": "articles/zero-trust-architecture.html",
+    "category": "security",
+    "readTime": "18 min read",
+    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=400&h=250&fit=crop&auto=format",
+    "author": "TechVoid Team"
+  },
+  {
+    "title": "Kubernetes Advanced Patterns",
+    "date": "2024-12-10",
+    "tags": ["DevOps", "Kubernetes", "Container Orchestration"],
+    "excerpt": "Master advanced Kubernetes patterns for production-ready container orchestration and microservices architecture.",
+    "file": "articles/kubernetes-patterns.html",
+    "category": "devops",
+    "readTime": "15 min read",
+    "image": "https://images.unsplash.com/photo-1518432031352-d6fc5c10da5a?w=400&h=250&fit=crop&auto=format",
+    "author": "TechVoid Team"
+  },
+  {
+    "title": "GPT-5 and the Future of Coding",
+    "date": "2024-12-08",
+    "tags": ["AI", "GPT", "Programming"],
+    "excerpt": "How GPT-5's advanced reasoning capabilities are transforming software development and what it means for developers.",
+    "file": "articles/gpt5-coding-future.html",
+    "category": "ai-ml",
+    "readTime": "10 min read",
+    "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=400&h=250&fit=crop&auto=format",
+    "author": "TechVoid Team"
+  },
+  {
+    "title": "Blockchain Scalability Solutions",
+    "date": "2024-12-05",
+    "tags": ["Blockchain", "Scalability", "Layer 2"],
+    "excerpt": "Exploring cutting-edge solutions to blockchain scalability challenges, from Layer 2 protocols to sharding technologies.",
+    "file": "articles/blockchain-scalability.html",
+    "category": "blockchain",
+    "readTime": "14 min read",
+    "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=400&h=250&fit=crop&auto=format",
+    "author": "TechVoid Team"
+  },
+  {
+    "title": "Advanced React Server Components",
+    "date": "2024-12-01",
+    "tags": ["React", "Server Components", "Performance"],
+    "excerpt": "Deep dive into React Server Components and how they're revolutionizing the way we think about client-server architecture.",
+    "file": "articles/react-server-components.html",
+    "category": "web-dev",
+    "readTime": "16 min read",
+    "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=400&h=250&fit=crop&auto=format",
+    "author": "TechVoid Team"
+  },
+  {
+    "title": "Quantum Computing Breakthroughs",
+    "date": "2024-11-28",
+    "tags": ["Quantum Computing", "Research", "Future Tech"],
+    "excerpt": "Latest breakthroughs in quantum computing and their potential impact on cryptography, optimization, and machine learning.",
+    "file": "articles/quantum-computing.html",
+    "category": "ai-ml",
+    "readTime": "20 min read",
+    "image": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=400&h=250&fit=crop&auto=format",
+    "author": "TechVoid Team"
+  },
+  {
+    "title": "Web3 Development Essentials",
+    "date": "2024-11-25",
+    "tags": ["Web3", "Smart Contracts", "DeFi"],
+    "excerpt": "Essential guide to Web3 development, covering smart contracts, DeFi protocols, and decentralized application architecture.",
+    "file": "articles/web3-development.html",
+    "category": "blockchain",
+    "readTime": "22 min read",
+    "image": "https://images.unsplash.com/photo-1642104704074-907c0698cbd9?w=400&h=250&fit=crop&auto=format",
+    "author": "TechVoid Team"
+  },
+  {
+    "title": "Advanced Cybersecurity Tactics",
+    "date": "2024-11-20",
+    "tags": ["Cybersecurity", "Threat Detection", "Security"],
+    "excerpt": "Advanced cybersecurity tactics for 2025, including AI-powered threat detection and zero-day exploit prevention.",
+    "file": "articles/cybersecurity-tactics.html",
+    "category": "security",
+    "readTime": "18 min read",
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400&h=250&fit=crop&auto=format",
+    "author": "TechVoid Team"
+  },
+  {
+    "title": "Docker Compose Production Secrets",
+    "date": "2024-11-15",
+    "tags": ["Docker", "DevOps", "Production"],
+    "excerpt": "Production-ready Docker Compose configurations and best practices for scalable containerized applications.",
+    "file": "articles/docker-compose-production.html",
+    "category": "devops",
+    "readTime": "13 min read",
+    "image": "https://images.unsplash.com/photo-1605745341112-85968b19335b?w=400&h=250&fit=crop&auto=format",
+    "author": "TechVoid Team"
+  },
+  {
+    "title": "TypeScript 5.5 Advanced Features",
+    "date": "2024-11-10",
+    "tags": ["TypeScript", "JavaScript", "Type Safety"],
+    "excerpt": "Exploring TypeScript 5.5's advanced features and how they improve type safety and developer experience.",
+    "file": "articles/typescript-advanced.html",
+    "category": "web-dev",
+    "readTime": "11 min read",
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=250&fit=crop&auto=format",
+    "author": "TechVoid Team"
+  },
+  {
+    "title": "Edge Computing Revolution",
+    "date": "2024-11-05",
+    "tags": ["Edge Computing", "IoT", "Performance"],
+    "excerpt": "How edge computing is revolutionizing IoT, real-time applications, and distributed system architectures.",
+    "file": "articles/edge-computing.html",
+    "category": "devops",
+    "readTime": "17 min read",
+    "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400&h=250&fit=crop&auto=format",
+    "author": "TechVoid Team"
+  },
+  {
+    "title": "Rust for System Programming",
+    "date": "2024-11-01",
+    "tags": ["Rust", "System Programming", "Performance"],
+    "excerpt": "Deep dive into Rust for system programming, memory safety, and building high-performance applications.",
+    "file": "articles/rust-system-programming.html",
+    "category": "web-dev",
+    "readTime": "19 min read",
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400&h=250&fit=crop&auto=format",
+    "author": "TechVoid Team"
+  },
+  {
+    "title": "AI Ethics in Software Development",
+    "date": "2024-10-28",
+    "tags": ["AI Ethics", "Machine Learning", "Responsible AI"],
+    "excerpt": "Exploring ethical considerations in AI development and implementing responsible AI practices in software projects.",
+    "file": "articles/ai-ethics.html",
+    "category": "ai-ml",
+    "readTime": "16 min read",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=250&fit=crop&auto=format",
+    "author": "TechVoid Team"
+  },
+  {
+    "title": "GraphQL Federation Patterns",
+    "date": "2024-10-25",
+    "tags": ["GraphQL", "API Design", "Microservices"],
+    "excerpt": "Advanced GraphQL federation patterns for building scalable, distributed API architectures.",
+    "file": "articles/graphql-federation.html",
+    "category": "web-dev",
+    "readTime": "21 min read",
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400&h=250&fit=crop&auto=format",
+    "author": "TechVoid Team"
+  },
+  {
+    "title": "Advanced Git Workflows",
+    "date": "2024-10-20",
+    "tags": ["Git", "Version Control", "DevOps"],
+    "excerpt": "Master advanced Git workflows, branching strategies, and collaboration patterns for large development teams.",
+    "file": "articles/advanced-git.html",
+    "category": "devops",
+    "readTime": "14 min read",
+    "image": "https://images.unsplash.com/photo-1556075798-4825dfaaf498?w=400&h=250&fit=crop&auto=format",
+    "author": "TechVoid Team"
+  },
+  {
+    "title": "WebAssembly Performance Optimization",
+    "date": "2024-10-15",
+    "tags": ["WebAssembly", "Performance", "Optimization"],
+    "excerpt": "Advanced WebAssembly optimization techniques for maximum performance in web applications.",
+    "file": "articles/webassembly-optimization.html",
+    "category": "web-dev",
+    "readTime": "18 min read",
+    "image": "https://images.unsplash.com/photo-1518432031352-d6fc5c10da5a?w=400&h=250&fit=crop&auto=format",
+    "author": "TechVoid Team"
+  }
+]
